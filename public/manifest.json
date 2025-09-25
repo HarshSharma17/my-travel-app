@@ -1,0 +1,11 @@
+{
+  "short_name": "Wanderly",
+  "name": "Wanderly — Curated Travel Experiences",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "64x64", "type": "image/svg+xml" }
+  ],
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#fb923c",
+  "background_color": "#ffffff"
+}
